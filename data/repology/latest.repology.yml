@@ -1,3 +1,40 @@
+- repo: nix_unstable
+  srcname: wiki-tui
+  visiblename: wiki-tui
+  version: 0.9.2
+  origversion: null
+  status: newest
+  summary: Simple and easy to use Wikipedia Text User Interface
+  maintainers:
+    - git@builditluc.eu
+    - mail@beyermatthias.de
+  licenses:
+    - MIT
+- repo: pkgsrc_2026_2
+  srcname: www/wiki-tui
+  binname: wiki-tui
+  visiblename: www/wiki-tui
+  version: 0.9.2
+  origversion: null
+  status: newest
+  summary: Simple and easy to use Wikipedia TUI
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - www
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: wiki-tui
+  binname: wiki-tui
+  visiblename: wiki-tui
+  version: 0.9.2
+  origversion: 0.9.2_1
+  status: newest
+  summary: Simple and easy to use Wikipedia Text User Interface
+  maintainers:
+    - ethamck@proton.me
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: wiki-tui
@@ -126,7 +163,7 @@
     - mail@beyermatthias.de
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: wiki-tui
   visiblename: wiki-tui
   version: 0.9.2
@@ -136,30 +173,5 @@
   maintainers:
     - git@builditluc.eu
     - mail@beyermatthias.de
-  licenses:
-    - MIT
-- repo: pkgsrc_2026_2
-  srcname: www/wiki-tui
-  binname: wiki-tui
-  visiblename: www/wiki-tui
-  version: 0.9.2
-  origversion: null
-  status: newest
-  summary: Simple and easy to use Wikipedia TUI
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - www
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: wiki-tui
-  binname: wiki-tui
-  visiblename: wiki-tui
-  version: 0.9.2
-  origversion: 0.9.2_1
-  status: newest
-  summary: Simple and easy to use Wikipedia Text User Interface
-  maintainers:
-    - ethamck@proton.me
   licenses:
     - MIT
