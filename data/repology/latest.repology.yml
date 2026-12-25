@@ -162,6 +162,18 @@
     - pin@netbsd.org
   categories:
     - www
+- repo: vaur
+  srcname: wiki-tui
+  binname: wiki-tui
+  visiblename: wiki-tui
+  version: 0.9.2
+  origversion: 0.9.2-1
+  status: newest
+  summary: A simple and easy to use Wikipedia Text User Interface
+  maintainers:
+    - andreas_baumann@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: wiki-tui
